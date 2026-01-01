@@ -1,0 +1,4 @@
+project_id = "rxcxcrzpwykvekiusovd"
+
+[functions.text-to-speech]
+verify_jwt = false
